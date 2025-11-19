@@ -1,0 +1,13 @@
+{
+  "name": "mrvirusx-session-generator",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": { "start": "node index.js" },
+  "dependencies": {
+    "@whiskeysockets/baileys": "latest",
+    "pino": "latest",
+    "express": "latest",
+    "qrcode": "latest",
+    "cors": "latest"
+  }
+}
